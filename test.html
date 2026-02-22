@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Code Test</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+    }
+  </script>
+</head>
+<body class="dark:bg-gray-950 bg-gray-100 min-h-screen flex items-center justify-center">
+  <div class="text-center px-6">
+    <div class="mb-8">
+      <span class="text-8xl">🚀</span>
+    </div>
+    <h1 class="text-4xl md:text-6xl font-extrabold dark:text-white text-gray-900 leading-tight mb-6 tracking-tight">
+      Claude Code in VS Code is working<br class="hidden md:block" />
+      perfectly on my Windows PC! 🚀
+    </h1>
+    <p class="dark:text-gray-400 text-gray-500 text-xl mb-10">
+      Powered by Claude &mdash; Anthropic
+    </p>
+    <button
+      onclick="this.textContent='🎉 Yes it does!'; this.classList.add('scale-105');"
+      class="transition-all duration-200 bg-indigo-600 hover:bg-indigo-500 active:scale-95 text-white text-2xl font-bold py-4 px-12 rounded-2xl shadow-lg shadow-indigo-500/30 hover:shadow-indigo-500/50 focus:outline-none focus:ring-4 focus:ring-indigo-400"
+    >
+      It works!
+    </button>
+  </div>
+</body>
+</html>
